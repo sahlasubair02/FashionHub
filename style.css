@@ -1,0 +1,1210 @@
+/* =========================================
+   FASHIONHUB - MODERN LUXURY DESIGN
+   Beige | Black | Gold | Minimalist
+========================================= */
+
+
+/* =========================================
+   1. GLOBAL SETTINGS
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --primary: #171717;
+    --secondary: #b69b70;
+    --gold-dark: #967b52;
+    --background: #f8f5f0;
+    --beige: #e8ded0;
+    --white: #ffffff;
+    --text: #171717;
+    --muted: #777777;
+    --border: #e5e0d8;
+    --danger: #b00020;
+    --success: #287a49;
+    --shadow: 0 10px 35px rgba(0, 0, 0, 0.07);
+    --transition: 0.3s ease;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--background);
+    color: var(--text);
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+}
+
+a {
+    color: inherit;
+}
+
+button,
+input,
+select,
+textarea {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible {
+    outline: 2px solid var(--secondary);
+    outline-offset: 3px;
+}
+
+
+/* =========================================
+   2. ANNOUNCEMENT BAR
+========================================= */
+
+.announcement {
+    background: var(--primary);
+    color: var(--white);
+    text-align: center;
+    padding: 11px 15px;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+
+/* =========================================
+   3. NAVIGATION
+========================================= */
+
+header {
+    background: var(--background);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.03);
+}
+
+.navbar {
+    min-height: 85px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 8%;
+    gap: 25px;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 27px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    white-space: nowrap;
+}
+
+.logo span {
+    color: var(--secondary);
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 35px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--primary);
+    font-size: 12px;
+    letter-spacing: 1px;
+    transition: var(--transition);
+}
+
+.nav-links a:hover {
+    color: var(--secondary);
+}
+
+.nav-icons {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.nav-icons a {
+    text-decoration: none;
+    color: var(--primary);
+    font-size: 22px;
+    transition: var(--transition);
+}
+
+.nav-icons a:hover {
+    color: var(--secondary);
+}
+
+
+/* =========================================
+   4. HERO SECTION
+========================================= */
+
+.hero {
+    min-height: 600px;
+    display: flex;
+    align-items: center;
+    padding: 80px 10%;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(0,0,0,0.62),
+            rgba(0,0,0,0.08)
+        ),
+        url('https://images.unsplash.com/photo-1483985988355-763728e1935b?w=1600')
+        center/cover no-repeat;
+
+    color: var(--white);
+}
+
+.hero-content {
+    max-width: 550px;
+    animation: fadeIn 1s ease;
+}
+
+.subtitle {
+    font-size: 12px;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 70px;
+    line-height: 1.15;
+    margin-bottom: 20px;
+}
+
+.hero-description {
+    font-size: 14px;
+    line-height: 2;
+    margin-bottom: 30px;
+}
+
+.hero-btn {
+    display: inline-block;
+    background: var(--secondary);
+    color: var(--white);
+    padding: 16px 32px;
+    text-decoration: none;
+    font-size: 11px;
+    letter-spacing: 2px;
+    transition: var(--transition);
+}
+
+.hero-btn:hover {
+    background: var(--white);
+    color: var(--primary);
+    transform: translateY(-4px);
+}
+
+
+/* =========================================
+   5. SECTION HEADINGS
+========================================= */
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-heading p {
+    color: var(--secondary);
+    letter-spacing: 3px;
+    font-size: 11px;
+    margin-bottom: 12px;
+}
+
+.section-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    font-weight: 500;
+}
+
+
+/* =========================================
+   6. CATEGORIES
+========================================= */
+
+.categories,
+.new-arrivals {
+    padding: 100px 8%;
+}
+
+.category-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.category-card {
+    height: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 35px;
+    color: var(--white);
+    background-position: center;
+    background-size: cover;
+    transition: 0.5s ease;
+    overflow: hidden;
+}
+
+.category-card:hover {
+    transform: translateY(-8px);
+}
+
+.women {
+    background-image:
+        linear-gradient(transparent, #0009),
+        url('https://images.unsplash.com/photo-1483985988355-763728e1935b?w=700');
+}
+
+.men {
+    background-image:
+        linear-gradient(transparent, #0009),
+        url('https://images.unsplash.com/photo-1617137968427-85924c800a22?w=700');
+}
+
+.accessories {
+    background-image:
+        linear-gradient(transparent, #0009),
+        url('https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=700');
+}
+
+.category-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+}
+
+.category-card a {
+    color: var(--white);
+    text-decoration: none;
+    margin-top: 10px;
+    font-size: 13px;
+}
+
+
+/* =========================================
+   7. HOME PRODUCT GRID
+========================================= */
+
+.product-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.product-card {
+    text-align: center;
+    transition: var(--transition);
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+}
+
+.product-card img {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+}
+
+.product-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    margin-top: 18px;
+}
+
+.product-card p {
+    color: var(--secondary);
+    margin: 10px;
+}
+
+.product-card button {
+    background: var(--primary);
+    color: var(--white);
+    border: none;
+    padding: 12px 25px;
+    transition: var(--transition);
+}
+
+.product-card button:hover {
+    background: var(--secondary);
+}
+
+
+/* =========================================
+   8. ABOUT SECTION
+========================================= */
+
+.about {
+    background: var(--beige);
+    text-align: center;
+    padding: 100px 20%;
+}
+
+.about > p:first-child {
+    color: var(--gold-dark);
+    letter-spacing: 3px;
+    font-size: 12px;
+}
+
+.about h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 45px;
+    margin: 20px 0;
+}
+
+.about > p:last-child {
+    font-size: 14px;
+    line-height: 2;
+}
+
+
+/* =========================================
+   9. FOOTER
+========================================= */
+
+footer {
+    background: var(--primary);
+    color: var(--white);
+    text-align: center;
+    padding: 60px 20px;
+}
+
+footer h2 {
+    font-family: 'Playfair Display', serif;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+footer p {
+    font-size: 12px;
+    color: #cccccc;
+    margin-top: 12px;
+}
+
+
+/* =========================================
+   10. ANIMATIONS
+========================================= */
+
+@keyframes fadeIn {
+
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+
+/* =========================================
+   11. SHOP BANNER
+========================================= */
+
+.shop-banner {
+    background: var(--beige);
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.shop-banner p {
+    color: var(--gold-dark);
+    font-size: 12px;
+    letter-spacing: 4px;
+}
+
+.shop-banner h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 55px;
+    margin: 20px 0;
+}
+
+.shop-banner span {
+    font-size: 14px;
+    color: #555;
+}
+
+
+/* =========================================
+   12. SHOP SECTION
+========================================= */
+
+.shop-section {
+    padding: 80px 8%;
+}
+
+.shop-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 35px;
+    gap: 20px;
+}
+
+.shop-heading p {
+    color: var(--secondary);
+    font-size: 11px;
+    letter-spacing: 3px;
+}
+
+.shop-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+}
+
+.shop-heading input,
+.shop-search {
+    padding: 14px 20px;
+    width: 260px;
+    border: 1px solid var(--border);
+    background: var(--white);
+    outline: none;
+    font-family: inherit;
+}
+
+.shop-heading input:focus,
+.shop-search:focus {
+    border-color: var(--secondary);
+}
+
+
+/* =========================================
+   13. SHOP FILTERS
+========================================= */
+
+.filter-buttons {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 40px;
+    flex-wrap: wrap;
+}
+
+.filter-btn {
+    border: 1px solid var(--primary);
+    background: transparent;
+    padding: 11px 25px;
+    transition: var(--transition);
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+    background: var(--primary);
+    color: var(--white);
+}
+
+
+/* =========================================
+   14. SHOP PRODUCT GRID
+========================================= */
+
+.shop-products {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 35px 25px;
+}
+
+.shop-product-card {
+    transition: var(--transition);
+    animation: fadeIn 0.7s ease;
+}
+
+.shop-product-card:hover {
+    transform: translateY(-8px);
+}
+
+.shop-product-card img {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+}
+
+.product-info {
+    padding: 18px 5px;
+}
+
+.product-info p {
+    color: var(--secondary);
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.product-info h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 21px;
+    margin: 10px 0;
+}
+
+.product-info span {
+    display: block;
+    margin-bottom: 15px;
+}
+
+.add-cart {
+    background: var(--primary);
+    color: var(--white);
+    border: none;
+    padding: 13px 25px;
+    width: 100%;
+    transition: var(--transition);
+    letter-spacing: 1px;
+}
+
+.add-cart:hover {
+    background: var(--secondary);
+}
+
+#noProducts {
+    text-align: center;
+    padding: 40px;
+}
+
+
+/* =========================================
+   15. PRODUCT DETAILS
+========================================= */
+
+.breadcrumb {
+    padding: 25px 8%;
+    font-size: 12px;
+    color: var(--muted);
+}
+
+.breadcrumb a {
+    text-decoration: none;
+    color: var(--primary);
+}
+
+.product-details {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 70px;
+    padding: 40px 8% 100px;
+    animation: fadeIn 1s ease;
+}
+
+.product-image img {
+    width: 100%;
+    height: 650px;
+    object-fit: cover;
+}
+
+.product-category {
+    color: var(--secondary);
+    letter-spacing: 3px;
+    font-size: 11px;
+}
+
+.product-description h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 43px;
+    margin: 20px 0;
+}
+
+.product-description h2 {
+    font-size: 25px;
+    font-weight: 400;
+    margin-bottom: 25px;
+}
+
+.description-text {
+    font-size: 13px;
+    color: #666;
+    line-height: 2;
+    margin-bottom: 30px;
+}
+
+.selection-group {
+    margin-bottom: 25px;
+}
+
+.selection-group h3 {
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+.size-options {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.size-btn {
+    min-width: 45px;
+    height: 45px;
+    padding: 0 15px;
+    background: var(--white);
+    border: 1px solid #ccc;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.size-btn:hover,
+.size-btn.selected {
+    background: var(--primary);
+    color: var(--white);
+    border-color: var(--primary);
+}
+
+#productColor {
+    padding: 12px;
+    width: 200px;
+    border: 1px solid #ccc;
+    background: var(--white);
+}
+
+.quantity-box {
+    display: flex;
+    align-items: center;
+    border: 1px solid #ccc;
+    width: fit-content;
+}
+
+.quantity-box button {
+    border: none;
+    background: transparent;
+    padding: 12px 18px;
+    font-size: 18px;
+}
+
+.quantity-box input {
+    width: 50px;
+    text-align: center;
+    border: none;
+    background: transparent;
+}
+
+#increase,
+#decrease {
+    cursor: pointer;
+    padding: 8px 15px;
+    background: var(--white);
+    border: 1px solid #ccc;
+    font-size: 18px;
+}
+
+#quantity {
+    width: 50px;
+    padding: 8px;
+    text-align: center;
+}
+
+.quantity-selector {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.quantity-selector button {
+    width: 40px;
+    height: 40px;
+    background: var(--white);
+    border: 1px solid #ccc;
+    font-size: 20px;
+}
+
+.quantity-selector input {
+    width: 55px;
+    height: 40px;
+    text-align: center;
+    border: 1px solid #ccc;
+}
+
+.product-buttons {
+    display: flex;
+    gap: 15px;
+    margin: 30px 0;
+}
+
+.add-product-btn,
+.buy-now-btn {
+    padding: 16px 25px;
+    transition: var(--transition);
+    flex: 1;
+}
+
+.add-product-btn {
+    background: var(--primary);
+    color: var(--white);
+    border: 1px solid var(--primary);
+}
+
+.buy-now-btn {
+    background: var(--secondary);
+    color: var(--white);
+    border: 1px solid var(--secondary);
+}
+
+.add-product-btn:hover,
+.buy-now-btn:hover {
+    background: var(--white);
+    color: var(--primary);
+}
+
+.product-extra {
+    border-top: 1px solid var(--border);
+    padding-top: 20px;
+    font-size: 12px;
+    line-height: 2.5;
+    color: #666;
+}
+
+.view-product-btn {
+    display: block;
+    background: var(--primary);
+    color: var(--white);
+    text-align: center;
+    text-decoration: none;
+    padding: 13px 20px;
+    margin-top: 10px;
+    font-size: 12px;
+    transition: var(--transition);
+}
+
+.view-product-btn:hover {
+    background: var(--secondary);
+}
+
+
+/* =========================================
+   16. AUTHENTICATION PAGES
+========================================= */
+
+.auth-container {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 30px;
+    background: var(--beige);
+}
+
+.auth-box {
+    background: var(--background);
+    width: 100%;
+    max-width: 450px;
+    padding: 55px 40px;
+    text-align: center;
+    box-shadow: var(--shadow);
+    animation: fadeIn 1s ease;
+}
+
+.auth-box h1 {
+    font-family: 'Playfair Display', serif;
+    letter-spacing: 3px;
+    font-size: 30px;
+}
+
+.auth-subtitle {
+    color: var(--secondary);
+    letter-spacing: 3px;
+    font-size: 11px;
+    margin: 15px 0 30px;
+}
+
+.auth-box input {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 18px;
+    border: 1px solid var(--border);
+    background: transparent;
+    outline: none;
+    font-family: inherit;
+}
+
+.auth-box input:focus {
+    border-color: var(--secondary);
+}
+
+.auth-box button {
+    width: 100%;
+    padding: 16px;
+    background: var(--primary);
+    color: var(--white);
+    border: none;
+    letter-spacing: 2px;
+    transition: var(--transition);
+}
+
+.auth-box button:hover {
+    background: var(--secondary);
+}
+
+.auth-message {
+    color: #8a493d;
+    font-size: 12px;
+    margin-bottom: 15px;
+}
+
+.auth-link {
+    font-size: 12px;
+    margin-top: 25px;
+}
+
+.auth-link a {
+    color: var(--gold-dark);
+}
+
+.back-home {
+    display: inline-block;
+    margin-top: 25px;
+    color: var(--primary);
+    font-size: 12px;
+}
+
+
+/* =========================================
+   17. ACCOUNT PAGE
+========================================= */
+
+.account-section {
+    min-height: 450px;
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.account-section h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 45px;
+    margin: 20px 0;
+}
+
+.account-section > p:first-child {
+    color: var(--secondary);
+    letter-spacing: 3px;
+    font-size: 12px;
+}
+
+.account-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 35px;
+    flex-wrap: wrap;
+}
+
+.account-buttons a {
+    background: var(--primary);
+    color: var(--white);
+    text-decoration: none;
+    padding: 15px 25px;
+    font-size: 12px;
+    transition: var(--transition);
+}
+
+.account-buttons a:hover {
+    background: var(--secondary);
+}
+
+
+/* =========================================
+   18. SHOP CONTROLS
+========================================= */
+
+.shop-controls {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.shop-controls select {
+    padding: 13px 18px;
+    border: 1px solid var(--border);
+    background: var(--white);
+    font-family: inherit;
+    cursor: pointer;
+}
+
+
+/* =========================================
+   19. RESPONSIVE DESIGN - TABLETS
+========================================= */
+
+@media (max-width: 992px) {
+
+    .navbar {
+        padding: 15px 5%;
+    }
+
+    .nav-links {
+        gap: 18px;
+    }
+
+    .hero h1 {
+        font-size: 55px;
+    }
+
+    .categories,
+    .new-arrivals {
+        padding: 75px 5%;
+    }
+
+    .product-details {
+        gap: 35px;
+    }
+
+    .product-image img {
+        height: 500px;
+    }
+
+    .about {
+        padding: 80px 10%;
+    }
+
+}
+
+
+/* =========================================
+   20. RESPONSIVE DESIGN - MOBILE
+========================================= */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        min-height: auto;
+        padding: 20px;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 18px;
+    }
+
+    .logo {
+        width: 100%;
+        text-align: center;
+    }
+
+    .nav-links {
+        justify-content: center;
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .nav-links a {
+        font-size: 11px;
+    }
+
+    .nav-icons {
+        justify-content: center;
+    }
+
+    .hero {
+        min-height: 500px;
+        padding: 60px 7%;
+    }
+
+    .hero h1 {
+        font-size: 45px;
+    }
+
+    .category-container,
+    .product-container {
+        grid-template-columns: 1fr;
+    }
+
+    .category-card {
+        height: 350px;
+    }
+
+    .section-heading h2 {
+        font-size: 34px;
+    }
+
+    .about {
+        padding: 70px 10%;
+    }
+
+    .about h2 {
+        font-size: 35px;
+    }
+
+    .shop-products {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .shop-heading {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .shop-heading input {
+        width: 100%;
+    }
+
+    .shop-controls {
+        width: 100%;
+        flex-direction: column;
+    }
+
+    .shop-search,
+    .shop-controls select {
+        width: 100%;
+    }
+
+    .shop-banner h1 {
+        font-size: 38px;
+    }
+
+    .product-details {
+        grid-template-columns: 1fr;
+        gap: 35px;
+        padding: 30px 5% 70px;
+    }
+
+    .product-image img {
+        height: 450px;
+    }
+
+    .product-description h1 {
+        font-size: 32px;
+    }
+
+}
+
+
+/* =========================================
+   21. SMALL MOBILE DEVICES
+========================================= */
+
+@media (max-width: 480px) {
+
+    .announcement {
+        font-size: 9px;
+        letter-spacing: 1px;
+    }
+
+    .navbar {
+        padding: 15px;
+    }
+
+    .nav-links {
+        gap: 10px;
+    }
+
+    .nav-links a {
+        font-size: 10px;
+    }
+
+    .hero {
+        min-height: 430px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hero-description {
+        font-size: 12px;
+    }
+
+    .categories,
+    .new-arrivals {
+        padding: 60px 5%;
+    }
+
+    .section-heading h2 {
+        font-size: 29px;
+    }
+
+    .category-card {
+        height: 300px;
+        padding: 25px;
+    }
+
+    .category-card h3 {
+        font-size: 27px;
+    }
+
+    .shop-section {
+        padding: 55px 5%;
+    }
+
+    .shop-products {
+        grid-template-columns: 1fr;
+    }
+
+    .shop-product-card img {
+        height: 350px;
+    }
+
+    .shop-banner {
+        padding: 70px 15px;
+    }
+
+    .shop-banner h1 {
+        font-size: 32px;
+    }
+
+    .product-image img {
+        height: 350px;
+    }
+
+    .product-buttons {
+        flex-direction: column;
+    }
+
+    .auth-container {
+        padding: 15px;
+    }
+
+    .auth-box {
+        padding: 40px 25px;
+    }
+
+    .account-section h1 {
+        font-size: 34px;
+    }
+
+    .account-buttons {
+        flex-direction: column;
+    }
+
+    .account-buttons a {
+        width: 100%;
+    }
+
+}
+
+
+/* =========================================
+   22. REDUCED MOTION ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+
+}
